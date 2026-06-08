@@ -1,0 +1,63 @@
+# ==============================================================
+# requirements.txt
+# Fitness Tracker — Barbell Exercise Classifier & Rep Counter
+#
+# Install all dependencies with:
+#   pip install -r requirements.txt
+#
+# Python version: 3.10+
+# ==============================================================
+
+
+# --------------------------------------------------------------
+# Core Data Layer
+# --------------------------------------------------------------
+numpy==1.26.4           # fast array math, FFT, signal processing
+pandas==2.2.1           # DataFrame, time-series indexing, resampling
+scipy==1.13.0           # Butterworth filter, FFT, chi-squared CDF
+
+
+# --------------------------------------------------------------
+# Machine Learning
+# --------------------------------------------------------------
+scikit-learn==1.4.2     # Naive Bayes, SVM, Random Forest, PCA,
+                        # KMeans, StandardScaler, cross-validation,
+                        # GridSearchCV, Pipeline, metrics
+
+
+# --------------------------------------------------------------
+# Deep Learning (Neural Network — Part 6)
+# --------------------------------------------------------------
+tensorflow==2.16.1      # Keras Sequential model, Dense, Dropout,
+                        # BatchNormalization, EarlyStopping
+                        # (includes keras as tensorflow.keras)
+
+
+# --------------------------------------------------------------
+# Visualization
+# --------------------------------------------------------------
+matplotlib==3.8.4       # time-series plots, subplots, confusion matrix
+seaborn==0.13.2         # statistical plots, box plots, heatmaps
+
+
+# --------------------------------------------------------------
+# Utilities
+# --------------------------------------------------------------
+glob2==0.7              # recursive file pattern matching (CSV loading)
+tqdm==4.66.2            # progress bars for long loops
+joblib==1.4.0           # parallel processing (used internally by sklearn)
+
+
+# --------------------------------------------------------------
+# Notebook support (optional — for interactive exploration)
+# --------------------------------------------------------------
+jupyter==1.0.0          # Jupyter notebook server
+ipykernel==6.29.4       # Jupyter kernel for Python
+ipywidgets==8.1.2       # interactive widgets in notebooks
+
+
+# --------------------------------------------------------------
+# Code quality (optional — for development)
+# --------------------------------------------------------------
+black==24.4.2           # code formatter
+flake8==7.0.0           # linter
